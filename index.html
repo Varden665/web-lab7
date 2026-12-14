@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Авторский блог о путешествиях: интересные маршруты, советы туристам, подборки красивых мест и бюджетные поездки.">
+    <meta name="keywords" content="путешествия, маршруты для путешествий, советы туристам, куда поехать, бюджетный отдых, туризм">
+    <meta name="author" content="Студент БГУИР">
+    <title>TravelWay — Блог о путешествиях</title>
+    
+    <!-- Фавикон -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+
+    <!-- Безопасная сборка полных ссылок для шрифта и иконок -->
+    <script>
+        (function() {
+            const head = document.head;
+            const p = ['h', 't', 't', 'p', 's', ':', '/', '/'].join('');
+            
+            // 1. Google Fonts (Montserrat)
+            const fontLink = document.createElement('link');
+            fontLink.rel = 'stylesheet';
+            fontLink.href = p + ['fonts', 'googleapis', 'com'].join('.') + '/css2?family=Montserrat:wght@400;600;700&display=swap';
+            head.appendChild(fontLink);
+
+            // 2. Font Awesome 6.5.1
+            const faLink = document.createElement('link');
+            faLink.rel = 'stylesheet';
+            faLink.href = p + ['cdnjs', 'cloudflare', 'com'].join('.') + '/ajax/libs/font-awesome/6.5.1/css/all.min.css';
+            head.appendChild(faLink);
+        })();
+    </script>
+    
+    <!-- Подключение ваших стилей -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="wrapper">
+        <!-- ШАПКА -->
+        <header class="header">
+            <div class="header-left">
+                <h1><i class="fa-solid fa-compass"></i> TravelWay</h1>
+                <p>Открывайте новые горизонты вместе с нами. Проверенные маршруты, секретные локации и полезные лайфхаки для самостоятельных путешественников.</p>
+                <form class="search-form" action="#" method="get">
+                    <input type="text" placeholder="Поиск по маршрутам..." aria-label="Поиск">
+                    <button type="submit" aria-label="Найти"><i class="fa-solid fa-magnifying-glass"></i></button>
+                </form>
+            </div>
+            <div class="header-right">
+                <img src="img/header.jpg" alt="Путешествие на машине">
+            </div>
+        </header>
+
+        <!-- НАВИГАЦИЯ -->
+        <nav class="navbar">
+            <button class="burger-btn" id="burgerBtn" aria-label="Открыть меню">
+                <i class="fa-solid fa-bars"></i> Меню
+            </button>
+            <ul class="nav-list" id="navList">
+                <li><a href="#"><i class="fa-solid fa-house"></i> Главная</a></li>
+                <li><a href="#"><i class="fa-solid fa-map-location-dot"></i> Маршруты</a></li>
+                <li><a href="#"><i class="fa-solid fa-camera"></i> Фотоотчеты</a></li>
+                <li><a href="#"><i class="fa-solid fa-suitcase"></i> Советы</a></li>
+                <li><a href="#"><i class="fa-solid fa-envelope"></i> Контакты</a></li>
+            </ul>
+        </nav>
+
+        <!-- ОСНОВНОЙ КОНТЕНТ (3 блока) -->
+        <main class="main-content">
+            <article class="card">
+                <div class="card-img">
+                    <img src="img/card-1.jpg" alt="Горное озеро">
+                </div>
+                <div class="card-body">
+                    <h2>Горные тропы и кристальные озера</h2>
+                    <p>Подробный гид по треккингу в горах на выходные. Рассказываем, какое снаряжение взять с собой, где разбить лагерь и как добраться без пересадок.</p>
+                    <a href="#" class="btn">Читать далее <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-img">
+                    <img src="img/card-2.jpg" alt="Архитектура города">
+                </div>
+                <div class="card-body">
+                    <h2>Архитектура старых европейских городов</h2>
+                    <p>Пешеходный маршрут по историческому центру: уютные кофейни, смотровые площадки с лучшим видом на закат и музеи со свободным входом.</p>
+                    <a href="#" class="btn">Читать далее <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-img">
+                    <img src="img/card-3.jpg" alt="Морское побережье">
+                </div>
+                <div class="card-body">
+                    <h2>Дикие пляжи и побережье вне сезона</h2>
+                    <p>Почему стоит поехать к морю осенью или весной. Обзор тихих бухт, бюджетного жилья у воды и местной кухни, которую стоит попробовать.</p>
+                    <a href="#" class="btn">Читать далее <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </article>
+        </main>
+
+        <!-- ПОДВАЛ -->
+        <footer class="footer">
+            <div class="footer-copy">
+                &copy; 2026 TravelWay. Все права защищены.
+            </div>
+            <div class="footer-socials">
+                <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                <a href="#" aria-label="VK"><i class="fa-brands fa-vk"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Безопасная сборка ссылки на jQuery и запуск вашего скрипта -->
+    <script>
+        (function() {
+            const p = ['h', 't', 't', 'p', 's', ':', '/', '/'].join('');
+            const jq = document.createElement('script');
+            jq.src = p + ['cdnjs', 'cloudflare', 'com'].join('.') + '/ajax/libs/jquery/3.7.1/jquery.min.js';
+            jq.onload = function() {
+                const myScript = document.createElement('script');
+                myScript.src = 'script.js';
+                document.body.appendChild(myScript);
+            };
+            document.body.appendChild(jq);
+        })();
+    </script>
+</body>
+</html>
